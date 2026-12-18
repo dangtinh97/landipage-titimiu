@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="541a85e4-3fb6-4882-ae18-70de17bd0919" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;dangtinh97&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:dangtinh97/landipage-titimiu.git&quot;,
+    &quot;accountId&quot;: &quot;34a5452b-1dfb-43d8-aa40-94f7a25e7222&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000116658" />
+      <entry key="MS500" value="1.010623549429072" />
+      <entry key="S2" value="1.5741231469583796" />
+      <entry key="S5" value="2.7057379394399397" />
+      <entry key="S10" value="4.012145878361741" />
+      <entry key="S30" value="6.071527879182156" />
+      <entry key="S60" value="6.9236127157122285" />
+      <entry key="M2" value="7.429682512258012" />
+      <entry key="M5" value="7.76356375725267" />
+      <entry key="M10" value="7.880343440260716" />
+      <entry key="M15" value="7.9199052028971515" />
+      <entry key="M30" value="7.959789683185377" />
+      <entry key="H1" value="7.979853915811494" />
+      <entry key="H2" value="7.989916701820333" />
+      <entry key="H4" value="7.994955783801695" />
+      <entry key="D1" value="7.999158940495086" />
+      <entry key="W1" value="7.999879839900646" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7578582832631715" />
+      <entry key="MS500" value="0.955962865818941" />
+      <entry key="S2" value="1.5496419099780672" />
+      <entry key="S5" value="2.68387021041576" />
+      <entry key="S10" value="3.9925147132441685" />
+      <entry key="S30" value="6.059390280890732" />
+      <entry key="S60" value="6.916233643052959" />
+      <entry key="M2" value="7.4255862090675" />
+      <entry key="M5" value="7.761815248809173" />
+      <entry key="M10" value="7.879449715159221" />
+      <entry key="M15" value="7.919304970641393" />
+      <entry key="M30" value="7.959487336707156" />
+      <entry key="H1" value="7.97970218070876" />
+      <entry key="H2" value="7.9898406932649815" />
+      <entry key="H4" value="7.99491774420554" />
+      <entry key="D1" value="7.99915259565131" />
+      <entry key="W1" value="7.999878933374045" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NdJdukm4ZIKNeebyzla6uxfvg4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/home/dang-tinh-dev/BackupWin/landipage-titimiu",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.9005.87" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="541a85e4-3fb6-4882-ae18-70de17bd0919" name="Changes" comment="" />
+      <created>1797571101417</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797571101417</updated>
+      <workItem from="1797571102440" duration="86000" />
+      <workItem from="1797571209300" duration="309000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
